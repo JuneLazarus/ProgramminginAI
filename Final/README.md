@@ -1,6 +1,6 @@
-# MyTorch：自研 CUDA 卷积神经网络框架使用说明（Task 2）
+# MyShit：自研 CUDA 卷积神经网络框架使用说明
 
-MyTorch（底层扩展模块名 `mytensor.pyd`）是基于 CUDA、cuBLAS、pybind11 和 Python 实现的轻量级深度学习框架。卷积、池化、全连接、归一化、交叉熵与参数更新均在 GPU 上通过 CUDA kernel / cuBLAS 执行，Python 端提供计算图自动微分（显式栈拓扑排序）以及接近 PyTorch 的层与模型封装。
+MyShit（底层扩展模块名 `mytensor.pyd`）是基于 CUDA、cuBLAS、pybind11 和 Python 实现的轻量级深度学习框架。卷积、池化、全连接、归一化、交叉熵与参数更新均在 GPU 上通过 CUDA kernel / cuBLAS 执行，Python 端提供计算图自动微分（显式栈拓扑排序）以及接近 PyTorch 的层与模型封装。
 
 ## 1. 环境要求
 
@@ -12,7 +12,7 @@ MyTorch（底层扩展模块名 `mytensor.pyd`）是基于 CUDA、cuBLAS、pybin
 ## 2. 目录结构与数据准备
 
 ```text
-HWF MyTorch/
+MyShit/
   ops.py               # Op、Value 基类与基于显式栈的自动微分 compute_gradient
   tensor.py            # Python Tensor 包装类与 TensorOp 算子定义
   layers.py            # 网络层、容器、优化器、调度器与预设模型
