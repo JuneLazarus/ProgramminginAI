@@ -22,7 +22,6 @@ MyShit/
     dataset/           # CIFAR-10 数据集目录
     runs/              # 训练过程 CSV 日志
     saves/             # 模型权重 .pkl 存档
-  report.pdf           # 实验报告
 ```
 
 数据集默认放置在 `assets/dataset/cifar-10-batches-py/`，即该目录下应直接包含 `data_batch_1` ~ `data_batch_5` 和 `test_batch`（标准 Python 版 CIFAR-10 解压后的结构），启动训练前请先自行下载数据集。
