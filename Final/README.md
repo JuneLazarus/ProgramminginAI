@@ -1,6 +1,6 @@
 # MyShit：自研 CUDA 卷积神经网络框架使用说明
 
-MyShit（底层扩展模块名 `mytensor.pyd`）是基于 CUDA、cuBLAS、pybind11 和 Python 实现的轻量级深度学习框架。卷积、池化、全连接、归一化、交叉熵与参数更新均在 GPU 上通过 CUDA kernel / cuBLAS 执行，Python 端提供计算图自动微分（显式栈拓扑排序）以及接近 PyTorch 的层与模型封装。
+MyShit（My Slow Hybrid Implementation Torch，底层扩展模块名 `mytensor.pyd`）是基于 CUDA、cuBLAS、pybind11 和 Python 实现的轻量级深度学习框架。卷积、池化、全连接、归一化、交叉熵与参数更新均在 GPU 上通过 CUDA kernel / cuBLAS 执行，Python 端提供计算图自动微分（显式栈拓扑排序）以及接近 PyTorch 的层与模型封装。
 
 ## 1. 环境要求
 
